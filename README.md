@@ -11,7 +11,9 @@ Classificação de imagens de componentes e periféricos de computadores em **14
 - `models/` — checkpoints `.pth` gerados durante o treinamento.
 
 ## Execução no Google Colab (GPU T4 Gratuita)
-1. Abra o Google Colab → **Arquivo → Abrir notebook → GitHub** e selecione este repositório e `notebooks/01_pipeline_cnn_transfer_learning.ipynb`.
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/FilipeSucupira/projeto-cnn-densenet121/blob/main/notebooks/01_pipeline_cnn_transfer_learning.ipynb)
+
+1. Clique no botão **Open in Colab** acima (ou abra no Colab via **Arquivo → Abrir notebook → GitHub**).
 2. Ative a GPU gratuita: **Ambiente de execução → Alterar o tipo de ambiente de execução → GPU T4**.
-3. Na primeira célula de código (*Setup Google Colab*), informe a URL do repositório GitHub e clique em **Ambiente de execução → Executar tudo**.
-4. Ao final, salve o notebook com as saídas (**Arquivo → Salvar uma cópia no GitHub** ou baixar `.ipynb`) e faça backup do checkpoint `models/densenet121_frozen_baseline.pth` (no Google Drive ou download local).
+3. Clique em **Ambiente de execução → Executar tudo** (`REPO_URL` já está preenchida na primeira célula).
+4. Ao final, ative `SAVE_TO_DRIVE = True` (ou `DOWNLOAD_LOCAL = True`) na última célula para guardar `models/densenet121_frozen_baseline.pth` e salve o notebook com as saídas (**Arquivo → Salvar uma cópia no GitHub**).
