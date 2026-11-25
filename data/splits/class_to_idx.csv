@@ -1,0 +1,15 @@
+class,idx
+cables,0
+case,1
+cpu,2
+gpu,3
+hdd,4
+headset,5
+keyboard,6
+microphone,7
+monitor,8
+motherboard,9
+mouse,10
+ram,11
+speakers,12
+webcam,13

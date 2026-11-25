@@ -1,0 +1,1 @@
+# Mantém a pasta models/ versionada no Git (pesos .pth são ignorados por padrão no .gitignore)

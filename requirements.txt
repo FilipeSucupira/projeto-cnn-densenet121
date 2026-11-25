@@ -1,0 +1,14 @@
+# Dependências do projeto DenseNet-121 (pc_parts)
+# Nota: No Google Colab, PyTorch/torchvision já vêm instalados com suporte a GPU CUDA.
+#       Em ambiente local com GPU NVIDIA, instale PyTorch via https://pytorch.org/get-started/locally/
+torch>=2.1
+torchvision>=0.16
+numpy>=1.24,<2.3
+pandas>=2.0
+matplotlib>=3.7
+seaborn>=0.13
+scikit-learn>=1.3
+Pillow>=10.0
+tqdm>=4.65
+jupyter
+ipykernel

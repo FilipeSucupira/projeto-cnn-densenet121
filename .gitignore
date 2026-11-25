@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Documentos internos da disciplina (evita publicar PDF da lauda em repo público)
+Material/*.pdf
+
+# Checkpoints grandes (salve o modelo final no Google Drive / Classroom ou remova esta linha se quiser versionar ~28MB)
+models/*.pth
+!models/.gitkeep
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
